@@ -23,7 +23,7 @@ async-trait = { version = "=0.1.89", optional = true }
 anyhow = { version = "=1.0.102", optional = true }
 
 [dev-dependencies]
-tokio = { version = "=1.52.3", features = ["macros", "rt-multi-thread"] }
+tokio = { version = "=1.53.0", features = ["macros", "rt-multi-thread"] }
 pretty_assertions = "=1.4.1"
 anyhow = "=1.0.102"
 proptest = "=1.11.0"
