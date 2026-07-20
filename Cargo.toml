@@ -11,7 +11,7 @@ keywords = ["llm", "prompt", "injection", "security", "sanitization"]
 categories = ["text-processing"]
 
 [dependencies]
-thiserror = "=2.0.18"
+thiserror = "=2.0.19"
 tracing = { version = "=0.1.44", features = ["attributes"] }
 unicode-normalization = "=0.1.25"
 aho-corasick = "=1.1.4"
