@@ -20,12 +20,12 @@ base64 = "=0.22.1"
 hex = "=0.4.3"
 regex = "=1.12.3"
 async-trait = { version = "=0.1.89", optional = true }
-anyhow = { version = "=1.0.102", optional = true }
+anyhow = { version = "=1.0.104", optional = true }
 
 [dev-dependencies]
 tokio = { version = "=1.52.3", features = ["macros", "rt-multi-thread"] }
 pretty_assertions = "=1.4.1"
-anyhow = "=1.0.102"
+anyhow = "=1.0.104"
 proptest = "=1.11.0"
 criterion = "=0.8.2"
 # For the llm-tests OpenRouter example client (gated behind feature, but
